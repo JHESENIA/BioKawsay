@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#4CAF50"          # Verde profesional
+backgroundColor = "#F5F7FA"       # Gris muy claro para el fondo
+secondaryBackgroundColor = "#FFFFFF" # Tarjetas en blanco
+textColor = "#262730"             # Texto oscuro elegante
+font = "sans serif"               # Fuentes limpias: sans serif, serif, monospace
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false

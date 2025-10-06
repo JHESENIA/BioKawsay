@@ -1,0 +1,25 @@
+# requirements.txt
+
+# --- Frontend ---
+streamlit
+streamlit-folium
+
+# --- Backend API ---
+fastapi
+uvicorn[standard]
+
+# --- Datos / CSV / NetCDF ---
+pandas
+numpy
+xarray
+
+# --- Mapas / Geolocalización ---
+folium
+geopy
+
+# --- Machine Learning ---
+scikit-learn
+joblib
+
+# --- Otros utilitarios ---
+requests

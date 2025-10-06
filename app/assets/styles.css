@@ -1,0 +1,77 @@
+/* ===== Estilos Globales ===== */
+body {
+    background-color: #f5f7fa; /* fondo claro elegante */
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ===== Encabezados ===== */
+h1, h2, h3 {
+    color: #2c3e50; /* azul oscuro elegante */
+    font-weight: 600;
+}
+
+/* ===== Botones ===== */
+.stButton>button {
+    background: linear-gradient(90deg, #1abc9c, #16a085);
+    color: white;
+    border-radius: 10px;
+    padding: 0.6em 1.2em;
+    font-size: 16px;
+    border: none;
+    transition: 0.3s;
+}
+
+.stButton>button:hover {
+    background: linear-gradient(90deg, #16a085, #1abc9c);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* ===== Sidebar ===== */
+.css-1d391kg, .css-1lcbmhc { /* sidebar */
+    background: #2c3e50 !important;
+    color: white !important;
+}
+
+.css-1lcbmhc h2 {
+    color: white !important;
+}
+
+/* ===== Tablas ===== */
+.stDataFrame, .stTable {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* ===== Cuadros de métricas ===== */
+.css-1ht1j8u {
+    background: white !important;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== Tarjetas elegantes ===== */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #16a085;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #2c3e50;
+    font-size: 15px;
+}
